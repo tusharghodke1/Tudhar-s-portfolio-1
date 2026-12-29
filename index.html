@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tushar | Developer Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+:root{--purple:#a78bfa;--blue:#38bdf8;--card:#111a2e;--muted:#a6b0c3}
+body{font-family:Arial,sans-serif;background:#080d1a;color:white;line-height:1.7}
+.container{width:90%;max-width:1100px;margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-size:26px;font-weight:bold;color:var(--purple)}
+nav ul{display:flex;list-style:none;gap:25px}
+nav a{text-decoration:none;color:white;transition:.3s}
+nav a:hover{color:var(--blue)}
+.hero{min-height:85vh;display:flex;align-items:center;padding:60px 0}
+.hero-content{max-width:750px}
+.tag{color:var(--blue);font-size:14px;letter-spacing:2px}
+h1{font-size:clamp(42px,7vw,75px);line-height:1.15;margin:20px 0}
+.gradient{background:linear-gradient(90deg,#a78bfa,#38bdf8);-webkit-background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:18px;max-width:600px}
+.buttons{margin-top:30px;display:flex;gap:15px;flex-wrap:wrap}
+.btn{padding:12px 25px;border-radius:8px;text-decoration:none;font-weight:bold;transition:.3s}
+.primary{background:linear-gradient(90deg,#8b5cf6,#38bdf8);color:white}
+.secondary{border:1px solid #64748b;color:white}
+.btn:hover{transform:translateY(-4px)}
+section{padding:75px 0}
+.section-title{font-size:34px;margin-bottom:12px}
+.subtitle{color:var(--muted);margin-bottom:35px}
+.about-box,.card{background:var(--card);border:1px solid #26334c;padding:25px;border-radius:15px}
+.about-box p,.card p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--purple)}
+.card h3{color:var(--blue);margin-bottom:10px}
+.card p{font-size:15px}
+.tag-list{display:flex;flex-wrap:wrap;gap:12px}
+.skill{background:#1c2943;padding:9px 18px;border-radius:25px;color:#c4b5fd;border:1px solid #354464}
+.journey{border-left:2px solid var(--purple);padding-left:25px}
+.journey-item{margin-bottom:28px}
+.journey-item h3{color:var(--blue)}
+.journey-item p{color:var(--muted)}
+.project-link{display:inline-block;margin-top:15px;color:var(--purple)}
+.contact-box{text-align:center;background:linear-gradient(135deg,#171d3a,#10243b);padding:45px 20px;border-radius:18px}
+footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid #26334c}
+@media(max-width:650px){
+nav{flex-direction:column;gap:15px}
+nav ul{gap:12px;flex-wrap:wrap;justify-content:center;font-size:13px}
+.hero{min-height:75vh}
+section{padding:55px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="container">
+<nav>
+<div class="logo">Tushar.</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#journey">Journey</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero container" id="home">
+<div class="hero-content">
+<span class="tag">WELCOME TO MY PORTFOLIO</span>
+<h1>Hi, I'm <span class="gradient">Tushar.</span><br>Aspiring Developer.</h1>
+<p>I am an ITI student passionate about coding, programming and technology. Currently learning Python and C, while working towards becoming a Data Analyst and Software Engineer. My long-term dream is to build intelligent AI applications.</p>
+<div class="buttons">
+<a href="#projects" class="btn primary">Explore My Work</a>
+<a href="#about" class="btn secondary">About Me</a>
+</div>
+</div>
+</section>
+
+<section class="container" id="about">
+<h2 class="section-title">About Me</h2>
+<p class="subtitle">Get to know me.</p>
+<div class="about-box">
+<p>Hello! My name is Tushar. I am a first-year ITI student preparing for MHT-CET PCM. I enjoy coding, programming and exploring new technologies. I have basic knowledge of C programming and I am learning Python from scratch. My goal is to develop strong programming skills and build real-world software projects. I believe in learning step by step, practising regularly and improving every day.</p>
+</div>
+</section>
+
+<section class="container" id="skills">
+<h2 class="section-title">My Skills</h2>
+<p class="subtitle">Technologies I know and am currently learning.</p>
+<div class="grid">
+<div class="card"><h3>C Programming</h3><p>Basic knowledge of programming concepts.</p></div>
+<div class="card"><h3>Python</h3><p>Beginner. Learning variables, data types, conditions and loops.</p></div>
+<div class="card"><h3>Problem Solving</h3><p>Developing logical thinking through programming practice.</p></div>
+<div class="card"><h3>Mathematics</h3><p>Preparing for MHT-CET PCM and building mathematical foundations.</p></div>
+</div>
+<h3 style="margin:30px 0 15px">My Learning Stack</h3>
+<div class="tag-list">
+<span class="skill">C</span>
+<span class="skill">Python</span>
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<span class="skill">SQL - Future Goal</span>
+<span class="skill">Data Science - Future Goal</span>
+<span class="skill">Artificial Intelligence - Future Goal</span>
+</div>
+</section>
+
+<section class="container" id="journey">
+<h2 class="section-title">My Learning Journey</h2>
+<p class="subtitle">Every expert starts as a beginner.</p>
+<div class="journey">
+<div class="journey-item"><h3>Current – ITI Student</h3><p>Studying in first year ITI and preparing for MHT-CET PCM.</p></div>
+<div class="journey-item"><h3>Programming Foundations</h3><p>Learning basic C programming and starting Python.</p></div>
+<div class="journey-item"><h3>Next – Data Analysis</h3><p>Planning to learn SQL, Excel, Power BI and Python libraries.</p></div>
+<div class="journey-item"><h3>Future – Software Engineering & AI</h3><p>Building real-world applications, exploring Machine Learning and developing AI projects.</p></div>
+</div>
+</section>
+
+<section class="container" id="projects">
+<h2 class="section-title">My Projects</h2>
+<p class="subtitle">My project-building journey starts here.</p>
+<div class="grid">
+<div class="card"><h3>Personal Portfolio Website</h3><p>My first portfolio website built using HTML and CSS to introduce myself, my skills and career goals.</p><span class="project-link">Currently Building</span></div>
+<div class="card"><h3>Python Practice Lab</h3><p>A collection of beginner Python programs to improve my coding and logical skills.</p><span class="project-link">Learning Stage</span></div>
+<div class="card"><h3>Future Data Analysis Project</h3><p>Planning to analyse real-world datasets using Python, SQL and data visualization.</p><span class="project-link">Upcoming</span></div>
+</div>
+</section>
+
+<section class="container">
+<h2 class="section-title">My Interests</h2>
+<div class="grid">
+<div class="card"><h3>💻 Coding</h3><p>Writing code and solving problems.</p></div>
+<div class="card"><h3>🤖 Artificial Intelligence</h3><p>Exploring the future of AI technology.</p></div>
+<div class="card"><h3>🎌 Anime</h3><p>Watching anime in my free time.</p></div>
+</div>
+</section>
+
+<section class="container" id="contact">
+<div class="contact-box">
+<h2 class="section-title">Let's Connect!</h2>
+<p class="subtitle">I am always interested in learning, building and exploring new opportunities.</p>
+<a href="mailto:YOUR_EMAIL@example.com" class="btn primary">Contact Me</a>
+</div>
+</section>
+
+<footer>
+<p>© <span id="year"></span> Tushar. Built with passion and code.</p>
+<p>Learning Today. Building Tomorrow. 🚀</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+
+</body>
+</html>
